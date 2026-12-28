@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.2/THL-Beton-v1.2-release.apk",
-  "sha256": "81824c304fd43605689ab4a894034ed9ade1e12e73f85542511391b1317f50b4",
+  "versionCode": 31,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.3/THL-Beton-v1.3-release.apk",
+  "sha256": "99bd2b68b93bef6de81b8d920961d8fc674b0269b79b551c7ac539811227dd77",
   "notes": {
-    "ar": "تصحيح هوية حساب المشغّل وفك الربط، اختيار الفوج عند ربط الحساب، تقاويم ورواتب الفوج للمشغّل، والثيم واللغة لحسابات الاطلاع",
-    "fr": "Correction de l'identité du compte opérateur et de la déliaison, choix de l'équipe à la liaison, calendriers et salaires de l'équipe, thème et langue en lecture seule",
-    "en": "Operator account identity and unlink fixes, squad choice at account linking, squad calendars and live salaries, theme and language for view-only accounts"
+    "ar": "حسابات الاطلاع: نفس صفحة العامل بالحضور والراتب وكشف الراتب، صورة العامل، ساعات إضافية وتأخير بالأرقام في التقويم، عامل الشهر كامل، ثيمات ملونة، والتحديثات تصل للجميع",
+    "fr": "Comptes lecture seule : même page employé (présences, salaire, bulletin), photo, heures supplémentaires et retards en chiffres au calendrier, employé du mois complet, thèmes couleur, mises à jour pour tous",
+    "en": "View-only accounts: same worker page (attendance, salary, payslip), worker photo, numeric overtime/late calendar badges, full Employee of the Month, colour themes, updates for everyone"
   }
 }
