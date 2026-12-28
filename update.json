@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V29/THL-Beton-v29-release.apk",
+  "versionCode": 30,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/v1.2/THL-Beton-v1.2-release.apk",
+  "sha256": "81824c304fd43605689ab4a894034ed9ade1e12e73f85542511391b1317f50b4",
   "notes": {
-    "ar": "تنظيم رأس لوحة القيادة: الاسم في سطر واحد وصورة صاحب الحساب",
-    "en": "Clean dashboard header: name on one line and account holder photo",
-    "fr": "En-tête du tableau de bord réorganisé : nom sur une ligne et photo du titulaire"
-  },
-  "sha256": "9fd1587a18159b732465c6c664527e0dd3f361201e815fa546d2da63f70cbd63",
-  "versionCode": 29,
-  "versionName": "29.0.0"
+    "ar": "تصحيح هوية حساب المشغّل وفك الربط، اختيار الفوج عند ربط الحساب، تقاويم ورواتب الفوج للمشغّل، والثيم واللغة لحسابات الاطلاع",
+    "fr": "Correction de l'identité du compte opérateur et de la déliaison, choix de l'équipe à la liaison, calendriers et salaires de l'équipe, thème et langue en lecture seule",
+    "en": "Operator account identity and unlink fixes, squad choice at account linking, squad calendars and live salaries, theme and language for view-only accounts"
+  }
 }
