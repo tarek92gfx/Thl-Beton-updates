@@ -1,11 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "27.0.0",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V27/THL-Beton-v27-release.apk",
-  "sha256": "57d8947fe33b66b247b2af7385f932e5c435e0019b43ed4364efc77527e03b58",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V28/THL-Beton-v28-release.apk",
   "notes": {
-    "ar": "اسم صاحب الحساب تحت التحية، بطاقة عامل الشهر تفتح صفحته، ومناصب افتراضية بالعربية والفرنسية والإنجليزية",
-    "fr": "Nom du titulaire du compte sous la salutation, carte Employé du mois, postes par défaut en arabe, français et anglais",
-    "en": "Account holder name under the greeting, Employee of the Month card navigation, default roles in Arabic, French and English"
-  }
+    "ar": "مزامنة فورية بعد كل تغيير، حسابات عمال للاطلاع فقط، مشغّل الإنتاج مرتبط بفوجو، وشاشة بداية جديدة",
+    "en": "Immediate sync after every change, view-only worker accounts, production operator linked to his squad, new splash screen",
+    "fr": "Synchronisation immédiate après chaque modification, comptes employés en lecture seule, opérateur lié à son équipe, nouvel écran de démarrage"
+  },
+  "sha256": "e6b4c1b8b2ba79b59f654d487226a9e7f01e546b629d480eb1fac917d1f3ce4b",
+  "versionCode": 28,
+  "versionName": "28.0.0"
 }
