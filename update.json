@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V28/THL-Beton-v28-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V29/THL-Beton-v29-release.apk",
   "notes": {
-    "ar": "مزامنة فورية بعد كل تغيير، حسابات عمال للاطلاع فقط، مشغّل الإنتاج مرتبط بفوجو، وشاشة بداية جديدة",
-    "en": "Immediate sync after every change, view-only worker accounts, production operator linked to his squad, new splash screen",
-    "fr": "Synchronisation immédiate après chaque modification, comptes employés en lecture seule, opérateur lié à son équipe, nouvel écran de démarrage"
+    "ar": "تنظيم رأس لوحة القيادة: الاسم في سطر واحد وصورة صاحب الحساب",
+    "en": "Clean dashboard header: name on one line and account holder photo",
+    "fr": "En-tête du tableau de bord réorganisé : nom sur une ligne et photo du titulaire"
   },
-  "sha256": "e6b4c1b8b2ba79b59f654d487226a9e7f01e546b629d480eb1fac917d1f3ce4b",
-  "versionCode": 28,
-  "versionName": "28.0.0"
+  "sha256": "9fd1587a18159b732465c6c664527e0dd3f361201e815fa546d2da63f70cbd63",
+  "versionCode": 29,
+  "versionName": "29.0.0"
 }
