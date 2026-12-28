@@ -1,0 +1,11 @@
+{
+  "versionCode": 26,
+  "versionName": "26.0.0",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V26/THL.Beton.Release.APK.apk",
+  "sha256": "a5574f90b0e2735d1a857b3ae8731ce50d4fad060828099809c80308a827904b",
+  "notes": {
+    "ar": "النسخة الرسمية الأولى: مزامنة أونلاين، تسجيل دخول، نسخ احتياطي على Drive وتحديثات تلقائية",
+    "fr": "Première version officielle : synchronisation en ligne, connexion, sauvegarde Drive et mises à jour automatiques",
+    "en": "First official release: online sync, login, Drive backup and automatic updates"
+  }
+}
