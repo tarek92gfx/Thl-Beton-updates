@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.5/THL-Beton-v1.5-release.apk",
-  "sha256": "dc7e73e631d4c768d5d05ff6c66c5956e66d57d6f038d697043b63029e8d11e8",
+  "versionCode": 35,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.7/THL-Beton-v1.7-release.apk",
+  "sha256": "f9423337c07dae976cea40bae1742d0db9cfce66a5651112bf4e9820de05ce34",
   "notes": {
-    "ar": "تقويم بخلايا مربعة شفافة وحدود مضيئة بلون الحالة: أيقونات في الأعلى، رقم اليوم في المنتصف، وساعات إضافية وتأخير في الأسفل",
-    "fr": "Calendrier à cases carrées transparentes avec bordure lumineuse selon le statut : icônes en haut, jour au centre, heures supplémentaires et retards en bas",
-    "en": "Square transparent calendar cells with glowing status border: icons on top, day number centred, overtime and lateness at the bottom"
+    "ar": "بيانات Firebase ورابط التحديث مثبتان في التطبيق ومخفيان من الواجهة: الهاتف الجديد يفتح مباشرة على تسجيل الدخول بلا لصق ولا إعدادات يدوية",
+    "fr": "Configuration Firebase et URL de mise à jour intégrées et masquées : un nouveau téléphone ouvre directement la connexion, sans collage ni réglage manuel",
+    "en": "Firebase config and update URL baked in and hidden from the UI: a fresh phone opens straight at login, no paste or manual setup"
   }
 }
