@@ -1,11 +1,11 @@
 {
-  "versionCode": 38,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.10/THL-Beton-release.apk",
-  "sha256": "cc0f91b00e430c79eac09626f9f650bc35ac955d071db4db7391adad9e209fb8",
+  "versionCode": 39,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.11/THL-Beton-release.apk",
+  "sha256": "afde2571c3a6146e2f57ae4f34473ad0f1b0ba875c93323b7b928b245142d5f6",
   "notes": {
-    "ar": "إصلاح حساب الفوج عند المشغل: المعوّض من خارج الفوج (تعويض منصب أو جمع بين منصبين نحو عامل يدوي) يتحسب في التقاسم كيف عند المسؤول، بلا منحة ضغط عمل بالغلط",
-    "fr": "Correction du calcul d'équipe chez l'opérateur : le remplaçant extérieur (remplacement ou double poste vers manœuvre) compte dans le partage comme chez l'admin, sans prime de pression erronée",
-    "en": "Operator squad fix: an outside substitute (substitution or dual role into manual worker) now counts in the wage share exactly as on admin, no wrong pressure bonus"
+    "ar": "إصلاح دخول العامل: ما عادش يبقى في شاشة تسجيل الدخول بلا رسالة، وأخطاء الدخول تبان بسببها، وزدنا نسيت كلمة السر",
+    "fr": "Correction de la connexion employé : plus de blocage silencieux, erreurs affichées avec leur cause, mot de passe oublié ajouté",
+    "en": "Worker login fix: no more silent stay on the login screen, sign-in errors show their reason, forgot password added"
   }
 }
