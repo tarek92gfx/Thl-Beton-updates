@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.8/THL-Beton-release.apk",
+  "versionCode": 37,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.9/THL-Beton-release.apk",
+  "sha256": "e1a3009015f6c36b144fe69d80fe28a7ad9d14dfb717480476bc38c9e33971aa",
   "notes": {
-    "ar": "تعويض منصب: اختر المنصب الجديد ثم العامل الغائب من ذاك المنصب، والفوج يظهر غير للعامل اليدوي. إذا ما كاش عامل في المنصب اكتب راتب المنصب الشهري",
-    "en": "Substitution: choose the new post, then the absent worker of that post; squad shows only for manual workers. If no worker exists in the post, enter its monthly salary",
-    "fr": "Remplacement de poste : choisissez le nouveau poste puis l'employé absent de ce poste ; l'équipe n'apparaît que pour le manœuvre. Sans employé dans le poste, saisissez son salaire mensuel"
-  },
-  "sha256": "787f46562875c5f8b059b84182e218f82314ea6788f182511b31827b28cc2ba7",
-  "versionCode": 36,
-  "versionName": "1.8"
+    "ar": "إصلاح تكرار عمال الفوج في هاتف المشغّل ورموز التقويم الخاصة، مع التسبيقات والاقتطاعات ومنحة الإطعام في صفحة الراتب",
+    "fr": "Correction des employés en double dans l'équipe de l'opérateur et des icônes spéciales du calendrier, avances, déductions et prime de repas",
+    "en": "Fix duplicated squad workers on the operator phone and calendar special icons, with advances, deductions and meal allowance in the salary view"
+  }
 }
