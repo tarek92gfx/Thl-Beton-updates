@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.9/THL-Beton-release.apk",
-  "sha256": "e1a3009015f6c36b144fe69d80fe28a7ad9d14dfb717480476bc38c9e33971aa",
+  "versionCode": 38,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.10/THL-Beton-release.apk",
+  "sha256": "cc0f91b00e430c79eac09626f9f650bc35ac955d071db4db7391adad9e209fb8",
   "notes": {
-    "ar": "إصلاح تكرار عمال الفوج في هاتف المشغّل ورموز التقويم الخاصة، مع التسبيقات والاقتطاعات ومنحة الإطعام في صفحة الراتب",
-    "fr": "Correction des employés en double dans l'équipe de l'opérateur et des icônes spéciales du calendrier, avances, déductions et prime de repas",
-    "en": "Fix duplicated squad workers on the operator phone and calendar special icons, with advances, deductions and meal allowance in the salary view"
+    "ar": "إصلاح حساب الفوج عند المشغل: المعوّض من خارج الفوج (تعويض منصب أو جمع بين منصبين نحو عامل يدوي) يتحسب في التقاسم كيف عند المسؤول، بلا منحة ضغط عمل بالغلط",
+    "fr": "Correction du calcul d'équipe chez l'opérateur : le remplaçant extérieur (remplacement ou double poste vers manœuvre) compte dans le partage comme chez l'admin, sans prime de pression erronée",
+    "en": "Operator squad fix: an outside substitute (substitution or dual role into manual worker) now counts in the wage share exactly as on admin, no wrong pressure bonus"
   }
 }
