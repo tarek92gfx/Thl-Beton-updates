@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.15/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.16/THL-Beton-release.apk",
   "notes": {
-    "ar": "تصحيح عاجل: رضوان وكل عامل مربوط يلقى صفحتو فقط، الصلاحية الغلط تتمسح، الانضباط = الحاضر من الأيام المسجلة، فلاتر العمال في سطر واحد وتجميع حسب المنصب، خط شاشة البداية ما يقطعش الشعار",
-    "en": "Urgent fix: linked workers see only their own page, wrong admin designation cleared, discipline = present/recorded days, one-row worker filters grouped by post, splash arc clear of logo",
-    "fr": "Correctif urgent : chaque travailleur lié voit uniquement sa page, fausse désignation admin effacée, discipline = présence/jours enregistrés, filtres sur une ligne et regroupement par poste"
+    "ar": "تصحيح: الحساب غير المربوط ما يدخلش كمسؤول، قائمة الحسابات المعينة مع حذف التعيين، تشخيص الصلاحية في الإعدادات، شريط الساعة ما عادش يتداخل مع التطبيق عند كل العمال",
+    "en": "Fix: unlinked account never admin, designated accounts list with revoke, access diagnostic in Settings, status bar no longer overlaps app for all workers",
+    "fr": "Correctif : compte non lié jamais admin, liste des comptes désignés avec révocation, diagnostic d'accès, barre de statut sans chevauchement pour tous"
   },
-  "sha256": "67545180656e67b15936c8825e493d2f21ab3101ec2fce6e36e97c6020829dcb",
-  "versionCode": 43,
-  "versionName": "1.15"
+  "sha256": "a8a2bbd5a8fb4c33f43f60d228238d6e1c09897de07770fa2e6a0642fbb6277e",
+  "versionCode": 44,
+  "versionName": "1.16"
 }
