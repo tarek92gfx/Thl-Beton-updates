@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.14/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.15/THL-Beton-release.apk",
   "notes": {
-    "ar": "تصحيح عاجل: المسؤول والمحاسب يتعرف عليهم التطبيق من ربطهم ومن هاتفهم حتى لو ما حفظوش البروفايل، بلا ما يتفتح الحساب غير المربوط",
-    "en": "Urgent fix: admin/accountant recognised from their link and device even without a saved profile; unlinked accounts stay locked out",
-    "fr": "Correctif urgent : responsable et comptable reconnus via leur liaison et leur appareil ; les comptes non liés restent bloqués"
+    "ar": "تصحيح عاجل: رضوان وكل عامل مربوط يلقى صفحتو فقط، الصلاحية الغلط تتمسح، الانضباط = الحاضر من الأيام المسجلة، فلاتر العمال في سطر واحد وتجميع حسب المنصب، خط شاشة البداية ما يقطعش الشعار",
+    "en": "Urgent fix: linked workers see only their own page, wrong admin designation cleared, discipline = present/recorded days, one-row worker filters grouped by post, splash arc clear of logo",
+    "fr": "Correctif urgent : chaque travailleur lié voit uniquement sa page, fausse désignation admin effacée, discipline = présence/jours enregistrés, filtres sur une ligne et regroupement par poste"
   },
-  "sha256": "3d38c3cdbce44d0953431916cba0fbae83e7458e534f45eb96390f658948b40e",
-  "versionCode": 42,
-  "versionName": "1.14"
+  "sha256": "67545180656e67b15936c8825e493d2f21ab3101ec2fce6e36e97c6020829dcb",
+  "versionCode": 43,
+  "versionName": "1.15"
 }
