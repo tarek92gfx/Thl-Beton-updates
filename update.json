@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.13/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.14/THL-Beton-release.apk",
   "notes": {
-    "ar": "إصلاح أمني: الحساب غير المربوط ما يدخلش نهائيا حتى يربط المسؤول بريده باسمه، كل عامل يدخل لصفحته فقط اطلاع فقط ويقدر يعدل اسمه تحت التحية فقط، المشغل يشوف فوجه، وفك الربط يخرج الحساب وحده",
-    "en": "Security fix: unlinked accounts cannot enter until the admin links their email; every worker sees only his own read-only page and may edit only his greeting name; operators see their squad; unlinking auto signs the account out",
-    "fr": "Correctif de sécurité : les comptes non liés ne peuvent pas entrer tant que l'administrateur ne lie pas leur e-mail ; chaque travailleur ne voit que sa page en lecture seule et ne peut modifier que son nom de salutation ; l'opérateur voit son équipe ; la déliaison déconnecte automatiquement le compte"
+    "ar": "تصحيح عاجل: المسؤول والمحاسب يتعرف عليهم التطبيق من ربطهم ومن هاتفهم حتى لو ما حفظوش البروفايل، بلا ما يتفتح الحساب غير المربوط",
+    "en": "Urgent fix: admin/accountant recognised from their link and device even without a saved profile; unlinked accounts stay locked out",
+    "fr": "Correctif urgent : responsable et comptable reconnus via leur liaison et leur appareil ; les comptes non liés restent bloqués"
   },
-  "sha256": "d05d39564d27fb3d42e02b52cc1b74168346add8ffc7aef5991d0e94345d3618",
-  "versionCode": 41,
-  "versionName": "1.13"
+  "sha256": "3d38c3cdbce44d0953431916cba0fbae83e7458e534f45eb96390f658948b40e",
+  "versionCode": 42,
+  "versionName": "1.14"
 }
