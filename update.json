@@ -1,11 +1,11 @@
 {
-  "versionCode": 39,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.11/THL-Beton-release.apk",
-  "sha256": "afde2571c3a6146e2f57ae4f34473ad0f1b0ba875c93323b7b928b245142d5f6",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.12/THL-Beton-release.apk",
   "notes": {
-    "ar": "إصلاح دخول العامل: ما عادش يبقى في شاشة تسجيل الدخول بلا رسالة، وأخطاء الدخول تبان بسببها، وزدنا نسيت كلمة السر",
-    "fr": "Correction de la connexion employé : plus de blocage silencieux, erreurs affichées avec leur cause, mot de passe oublié ajouté",
-    "en": "Worker login fix: no more silent stay on the login screen, sign-in errors show their reason, forgot password added"
-  }
+    "ar": "الشعار الجديد THL Béton في كل مكان بما فيه الإشعارات، تذكير تفقد العمال والبوانتاج على 08:00 صباحا (الجمعة مستثناة) مع زر بدء البوانتاج، وسجل العمليات ولى قابل للطي ومخفي افتراضيا",
+    "en": "New THL Béton logo everywhere including notifications; 08:00 pointage and worker-check reminder (Friday excluded) with a start-pointage button; audit log collapsible and hidden by default",
+    "fr": "Nouveau logo THL Béton partout, notifications incluses ; rappel pointage et suivi des travailleurs à 08:00 (vendredi exclu) avec bouton de démarrage du pointage ; journal des opérations repliable, masqué par défaut"
+  },
+  "sha256": "a350018407ee8f947c2fd5481d4fe868e5a5942db26bec93d802c16d44b991c3",
+  "versionCode": 40,
+  "versionName": "1.12"
 }
