@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.12/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.13/THL-Beton-release.apk",
   "notes": {
-    "ar": "الشعار الجديد THL Béton في كل مكان بما فيه الإشعارات، تذكير تفقد العمال والبوانتاج على 08:00 صباحا (الجمعة مستثناة) مع زر بدء البوانتاج، وسجل العمليات ولى قابل للطي ومخفي افتراضيا",
-    "en": "New THL Béton logo everywhere including notifications; 08:00 pointage and worker-check reminder (Friday excluded) with a start-pointage button; audit log collapsible and hidden by default",
-    "fr": "Nouveau logo THL Béton partout, notifications incluses ; rappel pointage et suivi des travailleurs à 08:00 (vendredi exclu) avec bouton de démarrage du pointage ; journal des opérations repliable, masqué par défaut"
+    "ar": "إصلاح أمني: الحساب غير المربوط ما يدخلش نهائيا حتى يربط المسؤول بريده باسمه، كل عامل يدخل لصفحته فقط اطلاع فقط ويقدر يعدل اسمه تحت التحية فقط، المشغل يشوف فوجه، وفك الربط يخرج الحساب وحده",
+    "en": "Security fix: unlinked accounts cannot enter until the admin links their email; every worker sees only his own read-only page and may edit only his greeting name; operators see their squad; unlinking auto signs the account out",
+    "fr": "Correctif de sécurité : les comptes non liés ne peuvent pas entrer tant que l'administrateur ne lie pas leur e-mail ; chaque travailleur ne voit que sa page en lecture seule et ne peut modifier que son nom de salutation ; l'opérateur voit son équipe ; la déliaison déconnecte automatiquement le compte"
   },
-  "sha256": "a350018407ee8f947c2fd5481d4fe868e5a5942db26bec93d802c16d44b991c3",
-  "versionCode": 40,
-  "versionName": "1.12"
+  "sha256": "d05d39564d27fb3d42e02b52cc1b74168346add8ffc7aef5991d0e94345d3618",
+  "versionCode": 41,
+  "versionName": "1.13"
 }
