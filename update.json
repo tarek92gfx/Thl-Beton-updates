@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.16/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.17/THL-Beton-release.apk",
   "notes": {
-    "ar": "تصحيح: الحساب غير المربوط ما يدخلش كمسؤول، قائمة الحسابات المعينة مع حذف التعيين، تشخيص الصلاحية في الإعدادات، شريط الساعة ما عادش يتداخل مع التطبيق عند كل العمال",
-    "en": "Fix: unlinked account never admin, designated accounts list with revoke, access diagnostic in Settings, status bar no longer overlaps app for all workers",
-    "fr": "Correctif : compte non lié jamais admin, liste des comptes désignés avec révocation, diagnostic d'accès, barre de statut sans chevauchement pour tous"
+    "ar": "تصحيح عاجل: المسؤول والمحاسب يرجعو يدخلو لحساباتهم، والحساب غير المربوط يبقى مرفوض",
+    "en": "Urgent fix: manager and accountant can sign back in; unlinked accounts stay refused",
+    "fr": "Correctif urgent : responsable et comptable peuvent se reconnecter ; comptes non liés toujours refusés"
   },
-  "sha256": "a8a2bbd5a8fb4c33f43f60d228238d6e1c09897de07770fa2e6a0642fbb6277e",
-  "versionCode": 44,
-  "versionName": "1.16"
+  "sha256": "f0fc2b39d10edbfa6785be852bf12358e665fae3ba42f0f71b838f68695c7dd1",
+  "versionCode": 45,
+  "versionName": "1.17"
 }
