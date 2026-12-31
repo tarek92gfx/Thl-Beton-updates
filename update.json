@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.22/THL-Beton-release.apk",
+  "versionCode": 53,
+  "versionName": "1.25",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.25/THL-Beton-release.apk",
+  "sha256": "a9a54c26eebb74581ecd5cbbac2902287b8d3defcf74fc7cf89e85442e49ba0b",
   "notes": {
-    "ar": "صلاحية المسؤول الأعلى ثابتة لصاحب التطبيق وما تنقصش",
-    "en": "Owner highest-admin access is now permanent and cannot be demoted",
-    "fr": "L'accès administrateur principal du propriétaire est désormais permanent"
-  },
-  "sha256": "66c40a739abfd8fbd98b7429de1fbc05e60e6559e1692ed10301c4d1953e104c",
-  "versionCode": 50,
-  "versionName": "1.22"
+    "ar": "استرجاع المحذوف من السحابة يرجع كلش حتى المكررة فوقها، والتنظيف يبقى عند المسؤول",
+    "fr": "La récupération cloud ramène tout, doublons inclus ; le nettoyage reste à l'administrateur",
+    "en": "Cloud recovery restores everything, duplicates included; cleanup stays with the admin"
+  }
 }
