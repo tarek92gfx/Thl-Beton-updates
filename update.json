@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.28/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.29/THL-Beton-release.apk",
   "notes": {
-    "ar": "أعمدة الراتب تتأقلم مع عرض البطاقة والصافي هو الأطول، بلا قص",
-    "en": "Salary columns fit the card width, net tallest, nothing clipped",
-    "fr": "Colonnes du salaire adaptées à la carte, net le plus haut, sans coupure"
+    "ar": "الكتابة تحت أعمدة الراتب ولات في سطر واحد دائما، بلا ما تتقسم ولا تفسد المنظر",
+    "en": "Salary chart labels now always stay on one line, never split or wrapped",
+    "fr": "Les libellés sous les colonnes du salaire restent toujours sur une seule ligne"
   },
-  "sha256": "1c626fe1e909f97a747959b4dd4151b64eabad86614ed74bedc2fbd02c97fab2",
-  "versionCode": 56,
-  "versionName": "1.28"
+  "sha256": "a30bab43d12ca25c008c56e8852eb3f627782599c930b95391888faedf1462cb",
+  "versionCode": 57,
+  "versionName": "1.29"
 }
