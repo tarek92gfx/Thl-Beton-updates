@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.18/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.19/THL-Beton-release.apk",
   "notes": {
-    "ar": "راتب العامل يولي كامل كيف عند المسؤول: تقاسم أجر الغائب، منحة ضغط العمل، تعويض منصب، الجمع بين منصبين، التسبيقات والاقتطاعات",
-    "en": "Worker salary now matches admin exactly: absent-wage share, pressure bonus, substitution, dual role, advances and deductions",
-    "fr": "Le salaire de l'ouvrier correspond désormais exactement à celui du responsable : partage, prime de pression, remplacement, double poste, avances et retenues"
+    "ar": "تسديد وقفل الشهر للكل بضغطة واحدة، إشعار العامل عند التسديد، تنبيه التسبيقات، نسخة Drive يومية، توقيع الاستلام، وويدجت الحضور",
+    "en": "One-tap pay & lock month, salary-paid worker notification, advance warning, daily Drive backup, receipt signature, attendance widget",
+    "fr": "Paie et clôture du mois en un toucher, notification de paiement, alerte avances, sauvegarde Drive quotidienne, signature de réception, widget de présence"
   },
-  "sha256": "40876abd0912c24073929b06a1c23255a010239b9dea35fd0fc025d5347fd44d",
-  "versionCode": 46,
-  "versionName": "1.18"
+  "sha256": "218eca2e6b024eb0f0524cff1199e75bbe5bb3eaa0b7419cedaa325c68b8276b",
+  "versionCode": 47,
+  "versionName": "1.19"
 }
