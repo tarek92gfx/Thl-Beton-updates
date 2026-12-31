@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.19/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.20/THL-Beton-release.apk",
   "notes": {
-    "ar": "تسديد وقفل الشهر للكل بضغطة واحدة، إشعار العامل عند التسديد، تنبيه التسبيقات، نسخة Drive يومية، توقيع الاستلام، وويدجت الحضور",
-    "en": "One-tap pay & lock month, salary-paid worker notification, advance warning, daily Drive backup, receipt signature, attendance widget",
-    "fr": "Paie et clôture du mois en un toucher, notification de paiement, alerte avances, sauvegarde Drive quotidienne, signature de réception, widget de présence"
+    "ar": "استرجاع صلاحية المسؤول، الدخول بـ Google، دعم هواتف هواوي بلا خدمات Google، وتشخيص صلاحية مبسط",
+    "en": "Admin access restored, Google sign-in, Huawei phones without Google services supported, simplified access diagnostic",
+    "fr": "Accès administrateur restauré, connexion Google, téléphones Huawei sans services Google pris en charge, diagnostic d'accès simplifié"
   },
-  "sha256": "218eca2e6b024eb0f0524cff1199e75bbe5bb3eaa0b7419cedaa325c68b8276b",
-  "versionCode": 47,
-  "versionName": "1.19"
+  "sha256": "bed8640af7502de2917dc336682082cf53d717344ac3399a48170caec2733729",
+  "versionCode": 48,
+  "versionName": "1.20"
 }
