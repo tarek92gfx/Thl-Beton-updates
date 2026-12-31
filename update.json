@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.20/THL-Beton-release.apk",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.21/THL-Beton-release.apk",
   "notes": {
-    "ar": "استرجاع صلاحية المسؤول، الدخول بـ Google، دعم هواتف هواوي بلا خدمات Google، وتشخيص صلاحية مبسط",
-    "en": "Admin access restored, Google sign-in, Huawei phones without Google services supported, simplified access diagnostic",
-    "fr": "Accès administrateur restauré, connexion Google, téléphones Huawei sans services Google pris en charge, diagnostic d'accès simplifié"
+    "ar": "استرجاع صلاحية المسؤول الأعلى وتصحيح صفحة العامل الفارغة",
+    "en": "Owner admin access restored and blank worker page fixed",
+    "fr": "Accès administrateur restauré et page employé vide corrigée"
   },
-  "sha256": "bed8640af7502de2917dc336682082cf53d717344ac3399a48170caec2733729",
-  "versionCode": 48,
-  "versionName": "1.20"
+  "sha256": "1b54d47f2d9919fca2a742e7bd2d529d8cbc33d138deb46872fe5001a903f132",
+  "versionCode": 49,
+  "versionName": "1.21"
 }
