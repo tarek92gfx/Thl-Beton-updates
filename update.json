@@ -1,11 +1,11 @@
 {
-  "versionCode": 53,
-  "versionName": "1.25",
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.25/THL-Beton-release.apk",
-  "sha256": "a9a54c26eebb74581ecd5cbbac2902287b8d3defcf74fc7cf89e85442e49ba0b",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.28/THL-Beton-release.apk",
   "notes": {
-    "ar": "استرجاع المحذوف من السحابة يرجع كلش حتى المكررة فوقها، والتنظيف يبقى عند المسؤول",
-    "fr": "La récupération cloud ramène tout, doublons inclus ; le nettoyage reste à l'administrateur",
-    "en": "Cloud recovery restores everything, duplicates included; cleanup stays with the admin"
-  }
+    "ar": "أعمدة الراتب تتأقلم مع عرض البطاقة والصافي هو الأطول، بلا قص",
+    "en": "Salary columns fit the card width, net tallest, nothing clipped",
+    "fr": "Colonnes du salaire adaptées à la carte, net le plus haut, sans coupure"
+  },
+  "sha256": "1c626fe1e909f97a747959b4dd4151b64eabad86614ed74bedc2fbd02c97fab2",
+  "versionCode": 56,
+  "versionName": "1.28"
 }
