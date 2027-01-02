@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.29/THL-Beton-release.apk",
+  "versionCode": 66,
+  "versionName": "1.38",
+  "apkUrl": "https://github.com/tarek92gfx/Thl-Beton-updates/releases/download/V1.38/THL-Beton-release.apk",
+  "sha256": "fb8d37668a7a1e587eec20135bde23fa41f35b3bcebacca3e884ec975ef76fd9",
   "notes": {
-    "ar": "الكتابة تحت أعمدة الراتب ولات في سطر واحد دائما، بلا ما تتقسم ولا تفسد المنظر",
-    "en": "Salary chart labels now always stay on one line, never split or wrapped",
-    "fr": "Les libellés sous les colonnes du salaire restent toujours sur une seule ligne"
-  },
-  "sha256": "a30bab43d12ca25c008c56e8852eb3f627782599c930b95391888faedf1462cb",
-  "versionCode": 57,
-  "versionName": "1.29"
+    "ar": "قفل الشهر في بطاقة العامل يقفل هذا العامل فقط، وقفل الكل من بطاقة الرواتب، مع فتح الشهر للكل لإلغاء قفل ديسمبر. التسبيق إذا فات الراتب يتسجل بعد تنبيه وتأكيد. قائمة النسخ الاحتياطية في الإعدادات ولات قابلة للطي ومخفية.",
+    "fr": "Verrouillage par travailleur, réouverture pour tous, avance supérieure au salaire avec confirmation, liste des sauvegardes repliable.",
+    "en": "Per-worker month lock, reopen-all to undo December, over-salary advance saves after warning confirmation, collapsible backup list."
+  }
 }
